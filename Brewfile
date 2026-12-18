@@ -12,6 +12,8 @@ brew "direnv"
 # Define and run multi-container apps (compose provider for docker/podman)
 brew "docker-compose"
 brew "ffmpeg"
+# Command-line fuzzy finder
+brew "fzf"
 brew "git"
 # Audit git repos for secrets
 brew "gitleaks"
